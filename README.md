@@ -25,4 +25,4 @@
 | :--- | :--- | :--- | :--- |
 | **Flattening Model** | Hosted dynamic CNAME/macros | Surveyor + partner tools | **Pre-merge CI/CD CIDR flattening in Git** |
 | **3rd-Party Live DNS SPOF** | Yes (vendor DNS in SMTP path) | Varies | **Zero (100% your own Cloudflare/Route53 DNS)** |
-| **Pricing** | Volume/domain tiers ($35–$100+/mo) | Per-domain tiers | **$0 Free (2) · $19/mo (15) · $39/mo (Unlimited)** |
+| **Pricing** | Volume/domain tiers ($35–$100+/mo) | Per-domain tiers | **100% Free Open-Source (`$0` MIT)** |
