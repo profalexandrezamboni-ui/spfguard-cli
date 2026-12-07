@@ -13,4 +13,6 @@ runs:
   steps:
     - name: Run SPFGuard Check
       shell: bash
-      run: python3 "${{ github.action_path }}/spfguard_engine.py"
+      env:
+        SPF_DOMAIN: "${{ inputs.domain }}"
+      run: python3 "${{ github.action_path }}/spfguard_cli.py" --domain "$SPF_DOMAIN"
