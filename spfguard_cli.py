@@ -20,7 +20,7 @@ def main() -> int:
     print(json.dumps(res, indent=2))
     exceeds = (res.get("runs", [{}])[0].get("properties", {}).get("verdict") == "FAIL_PERMERROR_RISK") if args.format == "sarif" else bool(res.get("exceeds_rfc7208_limit"))
     if exceeds:
-        print(f"\n[SPFGuard] RFC 7208 10-lookup ceiling exceeded! Automate multi-domain CIDR flattening ($19/mo Starter · $39/mo Team): https://specgate.profalexandrezamboni.workers.dev/#pricing", file=sys.stderr)
+        print(f"\n[SPFGuard] RFC 7208 10-lookup ceiling exceeded! Live SPF Flattener (100% Free MIT): https://specgate.profalexandrezamboni.workers.dev/tools/spf-10-lookup-flattener", file=sys.stderr)
         return 1
     return 0
 
